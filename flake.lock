@@ -20,28 +20,6 @@
         "type": "gitlab"
       }
     },
-    "arion": {
-      "inputs": {
-        "flake-parts": "flake-parts",
-        "haskell-flake": "haskell-flake",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795123106,
-        "narHash": "sha256-o2Etivu7MPA8q3P4unVbPIeXDsDz03wIRu1h2XUMb3c=",
-        "owner": "hercules-ci",
-        "repo": "arion",
-        "rev": "6f44c47a397384daaf7e4ac072d371e1f11b2f72",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "arion",
-        "type": "github"
-      }
-    },
     "boosteroid": {
       "inputs": {
         "nixpkgs": "nixpkgs"
@@ -97,27 +75,6 @@
       "original": {
         "owner": "sadjow",
         "repo": "claude-code-nix",
-        "type": "github"
-      }
-    },
-    "flake-parts": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "arion",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1793576659,
-        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
         "type": "github"
       }
     },
@@ -196,22 +153,6 @@
       "original": {
         "type": "git",
         "url": "ssh://git@gitlab.com/adrephos/gsm-flake.git"
-      }
-    },
-    "haskell-flake": {
-      "locked": {
-        "lastModified": 1776367004,
-        "narHash": "sha256-P2E65OCyIe2EjIG30vWF0HseHxZb4oujGdFhQInQ9c8=",
-        "owner": "srid",
-        "repo": "haskell-flake",
-        "rev": "dd6bbc834f5942f3255d9f9d7b06dbf14b84f05c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "srid",
-        "ref": "1.0.0",
-        "repo": "haskell-flake",
-        "type": "github"
       }
     },
     "herdr": {
@@ -372,7 +313,6 @@
     "root": {
       "inputs": {
         "anki-flake": "anki-flake",
-        "arion": "arion",
         "boosteroid": "boosteroid",
         "brave-previews": "brave-previews",
         "claude-code": "claude-code",

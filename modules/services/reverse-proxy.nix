@@ -42,6 +42,7 @@ in
       "jellyfin.${domain}" = proxy 8096;
       "manga.${domain}" = proxy config.services.suwayomi-server.settings.server.port;
       "pihole.${domain}" = proxy 8081;
+      "actual.${domain}" = proxy 5006;
 
       ${tsName} = {
         forceSSL = true;

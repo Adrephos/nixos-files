@@ -60,9 +60,6 @@
     veadotube-mini.url = "github:AugustoMegener/veadotube-mini-flake";
     veadotube-mini.inputs.nixpkgs.follows = "nixpkgs";
 
-    arion.url = "github:hercules-ci/arion";
-    arion.inputs.nixpkgs.follows = "nixpkgs";
-
     vpn-confinement.url = "github:Maroka-chan/VPN-Confinement";
 
     anki-flake.url = "gitlab:afriguez/anki-flake";
