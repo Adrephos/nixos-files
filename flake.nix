@@ -6,7 +6,6 @@
       self,
       nixpkgs,
       home-manager,
-      brave-previews,
       claude-code,
       gsm-flake,
       veadotube-mini,
@@ -40,8 +39,8 @@
     zen-browser.url = "github:youwen5/zen-browser-flake";
     zen-browser.inputs.nixpkgs.follows = "nixpkgs";
 
-    brave-previews.url = "github:kcalvelli/brave-browser-previews";
-    brave-previews.inputs.nixpkgs.follows = "nixpkgs";
+    helium.url = "github:oxcl/nix-flake-helium-browser";
+    helium.inputs.nixpkgs.follows = "nixpkgs";
 
     boosteroid.url = "github:Adrephos/boosteroid-flake";
 

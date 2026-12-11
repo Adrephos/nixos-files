@@ -1,7 +1,6 @@
 { pkgs, inputs, ... }:
 let
-  brave-packages = inputs.brave-previews.packages.${pkgs.stdenv.hostPlatform.system};
-  brave-nightly = brave-packages.brave-nightly;
+  helium = inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default;
 in
 {
   imports = [
@@ -23,7 +22,7 @@ in
     inotify-tools
     networkmanagerapplet
     pear-desktop
-    brave-nightly
+    helium
     chromium
     playerctl
     pamixer
