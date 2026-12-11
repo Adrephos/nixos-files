@@ -115,6 +115,7 @@ in
     pulseaudio
     pavucontrol
     prismlauncher
+    mcpelauncher-ui-qt
     proton-vpn
     proton-pass
     redland-wayland
