@@ -17,6 +17,9 @@ let
     yellow = "#f9e2af";
     peach = "#fab387";
     black = "#11111b";
+    bar = "#11111b";
+    border = "#313244";
+    dim = "#9399b2";
     gray = "#555869";
     darkGreen = "#99ffdd";
     darkYellow = "#ffcc66";
@@ -36,7 +39,7 @@ in
         start_hidden = true;
         passthrough = false;
         "gtk-layer-shell" = true;
-        height = 0;
+        height = 30;
 
         modules-left = [ "niri/workspaces" ];
         modules-center = [ "niri/window" ];
@@ -89,82 +92,61 @@ in
           border-radius: 0;
           font-family: JetBrainsMono Nerd Font, monospace;
           font-weight: bold;
-          font-size: 12px;
+          font-size: 13px;
           min-height: 0;
       }
 
+      /* Solid dark bar: readable on any wallpaper */
       window#waybar {
-          background: transparent;
+          background: ${colors.bar};
           color: ${colors.text};
+          border-top: 1px solid ${colors.border};
+      }
+
+      #workspaces {
+          margin: 0 6px;
       }
 
       #workspaces button {
-          padding: 4px;
-          color: ${colors.gray};
-          margin-right: 4px;
-          font-size: 10px;
+          padding: 0 8px;
+          margin: 3px 2px;
+          color: ${colors.dim};
+          background: transparent;
+          border-radius: 6px;
       }
 
       #workspaces button.active {
-          color: ${colors.subtext0};
+          color: ${colors.text};
       }
 
       #workspaces button.focused {
-          color: ${colors.subtext0};
-          background: ${colors.red};
-          border-radius: 10px;
+          color: ${colors.black};
+          background: ${colors.text};
       }
 
       #workspaces button.urgent {
           color: ${colors.black};
-          background: ${colors.green};
-          border-radius: 10px;
+          background: ${colors.red};
       }
 
       #workspaces button:hover {
-          background: ${colors.text};
           color: ${colors.black};
-          border-radius: 10px;
-      }
-
-      #window,
-      #clock,
-      #workspaces,
-      #tray {
-          background: ${colors.surface0};
-          padding: 0px 8px;
-          margin: 2px 0px;
-          margin-top: 2px;
-          /* border: 1px solid ${colors.surface1}; */
-      }
-
-      #tray {
-          border-radius: 10px;
-          margin-right: 10px;
-          background: ${colors.surface1};
-      }
-
-      #workspaces {
-          background: ${colors.surface1};
-          border-radius: 10px;
-          margin-left: 10px;
-          padding-right: 0px;
-          padding-left: 5px;
+          background: ${colors.lavender};
       }
 
       #window {
-          border-radius: 10px;
-          margin-left: 60px;
-          margin-right: 60px;
-          background: ${colors.surface1};
+          color: ${colors.text};
+          padding: 0 12px;
       }
 
+      #tray,
       #clock {
-          color: ${colors.subtext0};
-          border-radius: 10px 10px 10px 10px;
-          margin-right: 5px;
-          border-left: 0px;
-          background: ${colors.surface1};
+          padding: 0 12px;
+          color: ${colors.text};
+      }
+
+      #tray > .passive {
+          -gtk-icon-effect: dim;
       }
     '';
   };
